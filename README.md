@@ -1,22 +1,7 @@
-# Anchovy Labs Website
+# anchovylabs.ai
 
-Static company portfolio site for Anchovy Labs.
+One-page site for Anchovy Labs. Served by GitHub Pages from the `main` branch of this repository, with the custom domain in `CNAME`.
 
-## Pages
-- `index.html` - landing page with featured apps
-- `apps.html` - app portfolio cards
-- `about.html` - team story and values
-- `privacy.html` - privacy policy and regulations summary
-- `support.html` - FAQ and support contact
-
-## Features
-- Shared stylesheet (`styles.css`)
-- Dark mode by default with light-mode toggle
-- Mobile-first responsive layout
-- Scroll reveal animations with IntersectionObserver
-- Accessible semantic HTML5
-
-## Run Tests
-```bash
-python3 -m pytest test_website.py -v
-```
+- `index.html`: the page. `404.html`: shown for any address that no longer exists.
+- `qrion/`, `preciq/` and `privacy.html`: support and privacy pages for the two apps on the App Store. Their listings link to these addresses, so they stay for as long as the apps are on sale. `styles.css` and `assets/app-icons/preciq.webp` are used by them.
+- The previous site is kept in git history under the tag `backup/pre-simplify-2026-12-22`.
